@@ -170,6 +170,7 @@ section > h2 + .flow { margin-top: 0; }
 .list .num { color: var(--soft); font-size: 1.125rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .list .what h3 { font-size: 1.0625rem; }
 .list .what p { color: var(--soft); margin-top: 1px; max-width: 46em; font-size: 1rem; line-height: 1.45; }
+.length { margin-left: 8px; color: var(--soft); font-size: 1rem; font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .list .file { padding: 3px 0; }
 .list .files { margin-top: -3px; }
 .list .sub { grid-column: 2; padding: 3px 0; line-height: 1.5; }
