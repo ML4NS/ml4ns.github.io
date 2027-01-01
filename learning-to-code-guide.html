@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning to code for research, Machine Learning for Neuroscience</title>
+  <meta name="description" content="Practical advice on learning to code for research, from the team who teach Machine Learning for Neuroscience at Imperial College London.">
+  <meta property="og:title" content="Learning to code for research">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Practical advice on learning to code for research, from the team who teach Machine Learning for Neuroscience at Imperial College London.">
+  <meta property="og:url" content="https://ml4ns.github.io/learning-to-code-guide.html">
+  <meta property="og:image" content="https://ml4ns.github.io/assets/website_preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Machine Learning for Neuroscience">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ml4ns.github.io/learning-to-code-guide.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/guide.css">
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="index.html">ML4NS</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#teaching_staff">Team</a></li>
+          <li><a href="index.html#content">Module</a></li>
+          <li><a href="index.html#preparation">Pre-module</a></li>
+          <li><a href="index.html#assessment">Assessment</a></li>
+          <li><a href="index.html#schedule">Schedule</a></li>
+          <li><a href="index.html#lectures">Lectures</a></li>
+          <li><a href="index.html#labs">Labs</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme" aria-pressed="false">Dark theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Learning to code for research</h1>
+          <p class="when"><a href="index.html">Machine Learning for Neuroscience</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="guide">
+        <p class="lead">This guide is for anyone learning to code for research, including those who have never done it before. It is based on <a href="https://youtu.be/gu-oD_6AYVs" target="_blank" rel="noopener">Our Journeys</a>, a video in which five of us talk about how we started, what helped and what we wish we had known sooner.</p>
+
+        <nav class="contents" aria-labelledby="contents-h">
+          <h2 id="contents-h">Contents</h2>
+          <ol>
+            <li><a href="#start"><span class="num">1</span>Starting from where you are</a></li>
+            <li><a href="#project"><span class="num">2</span>Working on something real</a></li>
+            <li><a href="#language"><span class="num">3</span>Building on one programming language</a></li>
+            <li><a href="#help"><span class="num">4</span>Using what others have built</a></li>
+            <li><a href="#lines"><span class="num">5</span>Understanding every line</a></li>
+            <li><a href="#ai"><span class="num">6</span>Using AI assistants with care</a></li>
+            <li><a href="#stuck"><span class="num">7</span>Getting past a problem</a></li>
+            <li><a href="#theory"><span class="num">8</span>Learning the ideas behind the code</a></li>
+            <li><a href="#course"><span class="num">9</span>Making the most of a short course</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="start"><span class="num">1</span>Starting from where you are</h2>
+        <p>People come to coding from many directions. One of us tried it before university, some met it during an undergraduate degree, and some others began the MSc with no experience at all. Some of us did not expect it to become such a large part of our work.</p>
+        <p>It is slow at first. Writing a simple function or understanding a loop can take far longer than you expect, and that is normal. With regular use you get faster without noticing, and you start to think in whole blocks of code where you once worked line by line.</p>
+        <p>Some parts could be difficult, as they were for us. Give the ones you feel least sure about a little time, and ask for help when you need it. They become easier with practice, and they are often where you will learn the most.</p>
+
+        <h2 id="project"><span class="num">2</span>Working on something real</h2>
+        <p>Start small. Short online tutorials and challenges are a good way to begin, as long as you try each problem yourself before you look at the answer.</p>
+        <p>Then find a project. A real question to answer gave us a reason to keep going, and each problem showed us what we needed to learn next.</p>
+
+        <h2 id="language"><span class="num">3</span>Building on one programming language</h2>
+        <p>Get comfortable with one programming language before you worry about the others. What you learn first is a way of thinking, such as how to break a problem into steps and how to structure a program. That carries over to other languages, and much of what changes is the syntax.</p>
+        <p>Moving between languages can be frustrating at the start, because you may still type the syntax of the other one. It passes. One of us started with MATLAB and found Python much easier to learn because of it.</p>
+        <p>For machine learning, we mostly use Python because its libraries are clear and widely used. Over time, try to learn other languages and libraries as well. You cannot always predict which ones a future project will need.</p>
+
+        <h2 id="help"><span class="num">4</span>Using what others have built</h2>
+        <p>You do not have to work everything out alone. People all over the world have met the same problems and shared good ways of solving them. Knowing how to search, and how to ask a clear question, is a large part of coding.</p>
+        <ul>
+          <li>Read the documentation first. It tells you what each option means and how it affects the result. The <a href="https://scikit-learn.org/stable/" target="_blank" rel="noopener">scikit-learn</a> pages are a very good example.</li>
+          <li>Search <a href="https://stackoverflow.com/" target="_blank" rel="noopener">Stack Overflow</a> or search online when you are stuck. We all do.</li>
+          <li>Keep a cheat sheet of the functions you use most, so that you do not need to remember them all.</li>
+          <li>Ask your supervisor and the people around you. One of us asked for help at the start, and it made a real difference.</li>
+        </ul>
+
+        <h2 id="lines"><span class="num">5</span>Understanding every line</h2>
+        <p>It is easy to run a notebook from top to bottom, see that it works and feel that you have understood it. Slow down and check. Looking up one line usually takes a few seconds, and what you learn will be useful again in other work. In a course, it will also help you in the assessments.</p>
+        <ul>
+          <li>For each line, ask what the variable holds and what the code does to it.</li>
+          <li>Change something small, or remove it, and see what happens to the output.</li>
+          <li>If you get an error message, find out why before you undo the change.</li>
+          <li>Explain the code to a friend. You will quickly find the parts you are unsure about.</li>
+        </ul>
+        <p>A course or a tutorial is the best place to do this. Nothing depends on the code running perfectly, so you are free to break it and learn from what happens.</p>
+
+        <h2 id="ai"><span class="num">6</span>Using AI assistants with care</h2>
+        <p>Some of us use AI assistants to work faster. We also value having learned to code without them, because working through problems ourselves taught us how to think about them.</p>
+        <ul>
+          <li>Learn the basics first. Without them it is hard to tell what the suggested code does, whether it is right or how to use it.</li>
+          <li>Be careful when you ask an assistant to fix code that it wrote. It may repeat its own mistake, so you need to be able to debug the code yourself.</li>
+          <li>Look at the longer term. An assistant can save you time today and still slow you down later, if it does the basic work that you needed to practise.</li>
+          <li>Write your question out carefully. Describing what you have and what you want is sometimes enough to show you the answer before you send it.</li>
+        </ul>
+
+        <h2 id="stuck"><span class="num">7</span>Getting past a problem</h2>
+        <p>Everyone gets stuck, however long they have been coding. If you have been debugging for hours, give yourself a break and try again later, or ask someone for help. In our experience, the answer often comes quickly when you return to it.</p>
+        <p>The challenges are part of the work, and so is the satisfaction when you solve something by yourself. For many of us, that is what makes coding enjoyable. It also helps to remember what the code is for. In health research, the people who benefit can be patients.</p>
+
+        <h2 id="theory"><span class="num">8</span>Learning the ideas behind the code</h2>
+        <p>A library will give you an output whether or not you understand what it does. There is no need to understand all the code inside it, but try to learn the concept and how the model works. In research, it is our job to know what happens between the input and the output.</p>
+        <p>You do not need to be a mathematician. Much of machine learning is built from simple mathematics, and learning the basics turns a black box into something you can understand and explain. As more of the coding is automated, this understanding will matter even more.</p>
+
+        <h2 id="course"><span class="num">9</span>Making the most of a short course</h2>
+        <p>An intensive course and a long project need different approaches. This advice comes from our experience of the MSc in Translational Neuroscience, which includes our module on <a href="index.html">Machine Learning for Neuroscience</a>.</p>
+        <p>If your course lasts only a few weeks, the following can help.</p>
+        <ul>
+          <li>Put your energy into the practical sessions. You learn more by working through a problem than by hearing about it once, and there are people in the room who can help.</li>
+          <li>If you are tired and need a break, take it, but try to keep the labs for working.</li>
+          <li>Treat the course as complete in itself. Learn the material you are given, and leave other topics for when you have more time.</li>
+        </ul>
+        <p>A project that lasts several months gives you more freedom.</p>
+        <ul>
+          <li>Use the time to explore. With one clear objective, you can go much deeper than a course allows.</li>
+          <li>Return to the topics that you had to leave during the course.</li>
+        </ul>
+
+        <h2 id="source">About this guide</h2>
+        <p>This guide comes from a conversation between Nan Fletcher-Lloyd, Anastasia Gailly de Taurines, Iona Biggart, Antigone Fogel and Payam Barnaghi, recorded for this module. You can <a href="https://youtu.be/gu-oD_6AYVs" target="_blank" rel="noopener">watch the video</a> to hear it in our own words. If you are ready to start a project, continue with our guide to <a href="https://tmi-lab.github.io/research-problem-guide.html" target="_blank" rel="noopener">choosing a research problem</a>.</p>
+        <p>We are grateful to the Royal Academy of Engineering and Great Ormond Street Hospital, who support Payam Barnaghi&rsquo;s <a href="https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-awardees/research-chairs-and-senior-research-fellowships-awardees/cohort-17-and-18-2023-24/professor-payam-barnaghi/" target="_blank" rel="noopener">Research Chair</a>, and to the UK Dementia Research Institute, which supports <a href="https://ukdri.ac.uk/labs/barnaghi-lab" target="_blank" rel="noopener">our lab</a>. Their support makes our research possible and gives us time to share what we learn with a wider audience.</p>
+        <p>Claude, an AI assistant made by Anthropic, was used to prepare this text from the transcript of the video and to format it for this page. Payam Barnaghi has reviewed the content and is responsible for any mistakes.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div id="contact">
+        <h2>Contact</h2>
+        <p>Email <a href="https://www.imperial.ac.uk/people/p.barnaghi" target="_blank" rel="noopener">Payam Barnaghi</a> at <a href="mailto:p.barnaghi@imperial.ac.uk">p.barnaghi@imperial.ac.uk</a>.</p>
+        <p>If you spot anything incorrect or broken on this website, contact a member of the team.</p>
+      </div>
+      <div id="affiliation">
+        <h2>Affiliation</h2>
+        <p><a href="https://www.imperial.ac.uk/" target="_blank" rel="noopener">Department of Brain Sciences, Imperial College London</a></p>
+        <p><a href="https://ukdri.ac.uk/centres/care-research-technology" target="_blank" rel="noopener">Care Research and Technology Centre, UK Dementia Research Institute</a></p>
+      </div>
+      <div id="github">
+        <h2>Source and licence</h2>
+        <p>All the material is in the <a href="https://github.com/ML4NS/ml4ns.github.io" target="_blank" rel="noopener">ML4NS GitHub repository</a>.</p>
+        <p id="licensing">This work is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Software elements are also licensed under the <a href="https://opensource.org/licenses/BSD-3-Clause" target="_blank" rel="noopener">BSD 3-Clause Licence</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/guide.js"></script>
+</body>
+
+</html>
